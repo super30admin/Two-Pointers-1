@@ -1,3 +1,6 @@
+// Approach: Move the shorter of two pointers inward until they meet, tracking the largest area.
+// Time Complexity: O(n) — each pointer traverses the array at most once.
+// Space Complexity: O(1) — only pointer and area variables are used.
 class Solution {
     public int maxArea(int[] height) {
         if (height == null || height.length < 2) {

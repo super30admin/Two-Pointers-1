@@ -1,3 +1,6 @@
+// Approach: Sort the array, then use two pointers for each fixed element to find unique triplets.
+// Time Complexity: O(n^2) — sorting is O(n log n), and the nested two-pointer scans take O(n^2).
+// Space Complexity: O(log n) — sorting uses stack space; result storage is excluded.
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
         List<List<Integer>> result = new ArrayList<>();

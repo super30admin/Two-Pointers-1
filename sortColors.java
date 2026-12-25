@@ -1,3 +1,6 @@
+// Approach: Partition 0s and 2s around 1s using three pointers in one pass.
+// Time Complexity: O(n) — each element is visited or swapped at most a constant number of times.
+// Space Complexity: O(1) — sorting is performed in place with constant pointers.
 class Solution {
 
     public void swapp(int left, int right, int[] nums) {
